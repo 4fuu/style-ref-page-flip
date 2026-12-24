@@ -1,102 +1,102 @@
-# bloom 品牌手册风格规范
+# bloom Brand Guidelines Style Notes
 
-bloom 是一间虚构的私人图像档案馆，信条是 **a private collection of things worth looking at again**（值得再看一眼的私人收藏）。这本手册用克制的编辑设计把这句信条变成一套可翻阅的纸张语言，同时整套翻页都发生在浏览器里：纸会卷、会弯、会投影，而版式始终是平面上安静的排版。
+bloom is a fictional private image archive whose creed is **a private collection of things worth looking at again**. This booklet turns that sentence into a tactile paper language through restrained editorial design, and the whole page turn happens in the browser: paper curls, bends and casts shadows, while the layout stays quiet and flat.
 
-这份文档记录两件事：手册本身的品牌规则（色彩、字体、标志、版式、压印），以及翻页交互的参数与做法。
+These notes cover two things: the brand rules inside the booklet (colour, type, monogram, layout, embossing) and the parameters and techniques behind the page turn.
 
-## 语气
+## Voice
 
-- 文案短、轻、像档案标签：`one colour only: ink on paper, or paper on night.`
-- 编号代替标题：`01 the idea`、`04 the signature`、`05 the numerals`。
-- 日期用罗马数字：`XXXI-I-MMXXII`。
-- 全部小写正文，句首也不大写；标题保持小写。
-- 不解释、不推销：`By invitation, not for sale.`
+- Copy is short, light and filed like an archive label: `one colour only: ink on paper, or paper on night.`
+- Numbers replace headings: `01 the idea`, `04 the signature`, `05 the numerals`.
+- Dates use roman numerals: `XXXI-I-MMXXII`.
+- Body copy stays lowercase, even at the start of a sentence; headings are lowercase too.
+- Nothing is explained or sold: `By invitation, not for sale.`
 
-## 色彩
+## Colour
 
-| 名称 | 色值 | 用途 |
+| Name | Value | Use |
 | --- | --- | --- |
-| card | `#FBFAF7` | 最亮的纸白、色卡首格 |
-| paper | `#F6F4EF` | 印刷纸白、色卡次格 |
-| plate | `#EDE8E1` | 米灰卡片底色（ink on plate） |
-| card line | `#E2DED6` | 浅分隔 |
-| rule | `#D0CBC0` | 卡片虚线、辅助线 |
-| muted | `#A9A296` | 弱化图形、色卡灰 |
-| ink soft | `#6A665F` | 正文与说明文字 |
-| ink | `#1B1A17` | 标题、标志、黑色页底色 |
-| 桌面 | `#E2DDD6` | 画布背景；黑色跨页打开时过渡到 `#6F6659` |
+| card | `#FBFAF7` | Brightest paper white, first swatch |
+| paper | `#F6F4EF` | Print paper white, second swatch |
+| plate | `#EDE8E1` | Warm grey card stock (ink on plate) |
+| card line | `#E2DED6` | Light dividers |
+| rule | `#D0CBC0` | Card dashes and guide lines |
+| muted | `#A9A296` | Quiet graphics and grey swatch |
+| ink soft | `#6A665F` | Body copy and captions |
+| ink | `#1B1A17` | Headings, monogram, black pages |
+| Desk | `#E2DDD6` | Canvas backdrop; shifts to `#6F6659` while the black spread is open |
 
-- 没有品牌强调色：全册只用纸白、暖灰和墨黑；唯一的蓝色 `#7FB4E4` 只出现在「recolour」这条错误示范里。
-- 反白页（04 the signature）底色为 `#171512`，文字用 `#F3F0EA` / `#C9C4BB`，暗压印 pattern 只比底色亮一点。
-- 桌面不是纯色贴图：中心略亮、边缘略暗，叠一层非常淡的接触阴影和纸张的真实投影。
+- There is no brand accent colour: the booklet runs on paper white, warm greys and ink black. The only blue, `#7FB4E4`, appears in the "recolour" misuse tile.
+- Reversed pages (04 the signature) sit on `#171512` with `#F3F0EA` and `#C9C4BB` text; the dark embossed pattern is only a shade lighter than the page.
+- The desk is more than a flat fill: slightly brighter at the center, darker at the edges, with a faint contact shadow beneath the real cast shadows.
 
-## 字体
+## Typography
 
-| 字体 | 角色 | 用法 |
+| Typeface | Role | Use |
 | --- | --- | --- |
-| **Fraunces**（可变） | 标题、编号、字样 | 章节标题约 47px（900 × 1200 设计稿），`opsz 72`、`SOFT 40`、`WONK 0`、字距 -1%；巨型 `Aa` 用 `opsz 144`、300 字重、字距收紧并压印；罗马数字与 `M = 1000` 用 `opsz 72`；页脚罗马数字只描边不填色 |
-| **Cutive Mono** | 正文、标签、图注 | 18px / 22 行高（跨页正文），16.5px 表格与说明，12.5–15.5px 标签；正文两端对齐，用 `textLength` 把字距拉开，形成打字机式排版的紧边界 |
-| **Mr Dafoe** | 手写签名 `bloom` | 只用于签名本身：封面大压印、环衬与页面水印、04 右页的竖排白色大签名、封底小签名 |
+| **Fraunces** (variable) | Headings, numbers, specimens | Section headings around 47px on the 900 × 1200 artboard with `opsz 72`, `SOFT 40`, `WONK 0` and -1% tracking; the giant `Aa` uses `opsz 144`, weight 300 and tight tracking with embossing; roman numerals and `M = 1000` use `opsz 72`; the footer roman numerals are stroked, never filled |
+| **Cutive Mono** | Body, labels, captions | 18px / 22 leading for spread copy, 16.5px for tables and notes, 12.5–15.5px for labels; paragraphs are justified by stretching spacing with `textLength`, giving typewriter-style hard edges |
+| **Mr Dafoe** | Hand-drawn `bloom` signature | Only for the signature itself: large cover emboss, endpaper and page watermarks, the vertical white signature on 04, and the small back-cover signature |
 
-- 签名统一横向拉伸 1.2–1.7 倍并轻微逆时针倾斜（-9° ~ -11°）；04 右页竖向时旋转 -90°，字长沿竖直方向铺满页面。
-- 英文正文全部小写；表格标签与页脚罗马数字保持全大写。
-- 不用粗体、不用第二套衬线、不用投影；只有压印会用高光与阴影。
+- The signature is stretched horizontally 1.2–1.7× and tilted slightly counterclockwise (-9° to -11°). On the right page of 04 it rotates -90° and stretches along the vertical to fill the page.
+- English body copy is always lowercase; table labels and the footer roman numerals stay uppercase.
+- No bold weights, no second serif and no text shadows. Only embossing uses a highlight and a shadow.
 
-## 标志
+## Monogram
 
-- 两个等大的正方形并排（整体 2:1）；左格内切一个圆；一条水平中线贯穿两格；中间竖线等分两格。
-- 线宽 1/28 方高，方角圆端，永不填色；最小高度 32px（印刷 10mm），四周留白为半个标志高度。
-- 错误用法八格：stretch or squash、recolour、line weight、rotate、add shadows、fill any shape、set on busy image、wrong font。
-- 页脚组合固定：左下角小标志 + 右下角描边罗马数字 `XXXI-I-MMXXII`，全部做盲压印，颜色只比纸白深一点。
+- Two equal squares side by side (2:1 overall); an inscribed circle fills the left square; a horizontal midline runs through both; a vertical line splits them.
+- Stroke is 1/28 of the square height with square caps, and the mark is never filled. Minimum height is 32px on screen (10mm in print), with clear space of half the mark's height on every side.
+- Eight misuse tiles: stretch or squash, recolour, line weight, rotate, add shadows, fill any shape, set on busy image, wrong font.
+- The footer lockup is fixed: small monogram bottom left, stroked roman `XXXI-I-MMXXII` bottom right, all in blind emboss only a shade darker than paper.
 
-## 版式
+## Layout
 
-- 设计稿 900 × 1200（3:4）。左页外边距 92、内边距 74；右页内边距 74、外边距 88–90。
-- 标题基线在左页 y ≈ 160，右页同高；04 的左页标题落在垂直中点附近（y ≈ 606）。
-- 正文块宽 222–276，放在标题右侧或顶部右侧，两端对齐，最后一行左对齐。
-- 编号表格用 1px 细线（`#B9B5AD`）分隔，行高 39–62，左列弱化标签、右列正文；不用底色、不用外框。
-- 页脚位于 y ≈ 1080–1097，与正文之间留出 ≥ 80 的空白。
-- 内容顺序：封面 → 环衬 → 目录 → 01 the idea → 02 the monogram → 03 logo usage → 04 the signature → 05 the numerals → 06 colour palette → 07 typography → 封底。
+- Artboard is 900 × 1200 (3:4). Left pages have a 92 outer margin and 74 gutter margin; right pages have 74 gutter and 88–90 outer margins.
+- Headings sit on a baseline near y = 160 on both sides; the 04 left heading lands near the vertical middle (y ≈ 606).
+- Body blocks are 222–276 wide, placed to the right of the heading or at the top right, justified with a flush-left last line.
+- Numbered tables use 1px hairlines (`#B9B5AD`) with 39–62 row heights, quiet labels in the left column and body copy on the right. No fills and no boxes.
+- Footers sit near y = 1080–1097 with at least 80 units of space above them.
+- Reading order: cover → endpaper → contents → 01 the idea → 02 the monogram → 03 logo usage → 04 the signature → 05 the numerals → 06 colour palette → 07 typography → back cover.
 
-## 压印与纸张
+## Embossing and paper
 
-- **盲压印**：字形用比纸白略深的同色（`#F5F3EF`），左上偏移 -1.8 / -2.2 叠白色高光，右下偏移 2.2 / 2.9 叠暖灰阴影（`#A39C8E`，36%），高斯模糊 1.9。深色页用暗压印：阴影纯黑 42%，高光 `#3B352D` 42%。
-- **纸张**：底白 `#FAF9F8`，叠加约 2% 的单色颗粒；书脊内侧 140px 做渐变阴影（最深约 11% 暖黑），外沿用 3% 的上下压暗收边。
-- **页脚与环衬**：环衬是 6 行错位的 `bloom` 压印 pattern，斜 -11°、横向拉伸 1.25；内页水印只出现一个，压在正文后面或角落。
-- **纸张厚度**：7 张纸，每张 0.024 个世界单位，书页离桌面 0.1；纸垛用带页边细线的方块补厚度，颜色 `#ECE9E3`。
-- **光照**：左上暖白平行光（1.27）加环境光（2.2），页面粗糙度 0.93；VSM 软阴影半径 11、模糊采样 16，2048 贴图。软渲染环境自动降到 1024 / 8 采样。
+- **Blind emboss**: glyphs use paper white slightly darkened (`#F5F3EF`), with a white highlight offset -1.8 / -2.2 at top left and a warm grey shadow (`#A39C8E`, 36%) offset 2.2 / 2.9 at bottom right, blurred by 1.9. Dark pages use a dark emboss: pure black shadow at 42% and a `#3B352D` highlight at 42%.
+- **Paper**: `#FAF9F8` base with about 2% monochrome grain, a 140px gutter gradient (up to 11% warm black), and 3% top and bottom edge shading.
+- **Footers and endpaper**: the endpaper is a six-row offset `bloom` emboss pattern tilted -11° and stretched 1.25× horizontally. Interior pages carry at most one watermark behind the copy or in a corner.
+- **Sheet thickness**: seven sheets at 0.024 world units each, resting 0.1 above the desk; thin-lined `#ECE9E3` page-edge blocks supply the visible stack.
+- **Lighting**: warm white directional light from the upper left (1.27) plus ambient light (2.2), page roughness 0.93. VSM soft shadows use radius 11 with 16 blur samples on a 2048 map, dropping to 1024 / 8 samples in software-rendered environments.
 
-## 翻页
+## Page turn
 
-- 世界坐标里一页宽 3、高 4，书脊在 x = 0。每张纸 44 × 30 网格，沿 u（书脊到外沿）积分卷曲，v（下到上）决定折角的相位。
-- 进度 `t` 从 0（平放右侧）到 1（平放左侧）；每一行先算出自己的局部进度：
+- In world units a page is 3 wide and 4 tall, with the spine at x = 0. Each sheet is a 44 × 30 grid, integrated along u (spine to outer edge) while v (bottom to top) sets the corner phase.
+- Progress `t` runs from 0 (flat on the right) to 1 (flat on the left). Each row gets its own local progress:
 
   `tv = clamp(t + dir × cornerSign × lead × sign(1−2v) · |1−2v|^0.72)`
 
-- 当 `tv < PEEL`（0.5）时，内侧 `u₀ = 1 − tv / PEEL` 保持平放，只有外侧卷起，形成捏住一个角的折角；超过之后整行绕书脊旋转。
-- 旋转角 `h = π · tv^0.85`，弯曲 `K = 0.5 · sin(π · tv)`，沿弧长再叠加 `K · s^1.15` 的曲率。`t = 1` 时 `h = π`、`K = 0`，整页自然落平在左侧。
-- 材质按 `gl_FrontFacing` 在正反纹理间切换，背面 UV 横向镜像；法线由网格差分求得，随卷曲自然产生明暗。
-- **拖拽**：局部进度与指针横向位移线性对应，拖满约 1.02 个页宽翻完；`lead` 由抓取位置决定（靠近角最大 0.2，靠近中点 0.016）；松手时进度超过 28% 或速度够快就翻完，否则回弹。
-- **悬停**：指针距外角 0.95 个世界单位以内时，`lead` 最多抬到 0.17，纸角先掀起一小块。
-- **点击 / 自动翻页**：0.88–1.02 秒，`easeInOutCubic`，`lead` 0.15–0.21 并在后 45% 收回。
-- **自动演示（约 15 秒）**：封面 1.0s + 停顿 0.64s → 目录 0.95s + 0.88s → 01/02 0.95s + 1.0s → 03 0.95s + 1.0s → 黑色跨页 1.02s + 1.62s → 05/06 0.9s + 0.34s → 07 0.88s + 0.3s → 封底 0.95s + 0.5s → 七张纸从后往前错峰 0.115s、每张 0.82s 的扇页，`easeInOutSine`，`lead` 0.22。
-- **背景**：黑暗程度 = `clamp(t₃) × clamp(1 − t₄)`，扇页期间（同时多张纸在飞）强制为 0；6.5/s 指数平滑，超过 0.45 时 UI 文字切换为浅色。
-- **居中**：合上正面时整本书左移半个页宽，合上背面时右移半个页宽，中间跨页始终居中；平移用 3.4/s 的指数收敛，在翻页过程中自然滑过去。
-- **收尾**：`prefers-reduced-motion` 跳过自动演示；指针事件使用 Pointer Capture，触屏同样可拖；页面闲置时停止重绘，只有状态变化才触发 `renderer.render`。
+- While `tv < PEEL` (0.5), the inner `u₀ = 1 − tv / PEEL` stays flat and only the outer strip curls, giving the lifted-corner fold. Beyond that the whole row rotates around the spine.
+- Rotation is `h = π · tv^0.85` and bend is `K = 0.5 · sin(π · tv)`, with an extra `K · s^1.15` curvature along the arc. At `t = 1`, `h = π` and `K = 0`, so the sheet lands flat on the left.
+- The material switches front and back textures on `gl_FrontFacing` and mirrors the back UV horizontally; normals come from grid finite differences so the curl shades naturally.
+- **Drag**: local progress tracks horizontal pointer movement linearly, with a full turn at about 1.02 page widths. `lead` depends on where the sheet is grabbed: up to 0.2 near a corner and 0.016 near the middle. On release, past 28% or with enough speed the turn completes, otherwise the sheet falls back.
+- **Hover**: within 0.95 world units of an outer corner, `lead` rises to 0.17 so the paper lifts before the drag begins.
+- **Click and automatic turns**: 0.88–1.02 seconds with `easeInOutCubic`; `lead` of 0.15–0.21 pulls back over the last 45% of the turn.
+- **Auto demo (about 15 seconds)**: cover 1.0s + hold 0.64s → contents 0.95s + 0.88s → 01/02 0.95s + 1.0s → 03 0.95s + 1.0s → black spread 1.02s + 1.62s → 05/06 0.9s + 0.34s → 07 0.88s + 0.3s → back cover 0.95s + 0.5s → all seven sheets fan back in reverse order, staggered 0.115s apart at 0.82s each with `easeInOutSine` and `lead` 0.22.
+- **Backdrop**: darkness is `clamp(t₃) × clamp(1 − t₄)`, forced to 0 while the fan has several sheets in flight, smoothed at 6.5/s; above 0.45 the UI text turns light.
+- **Centering**: the closed front shifts the booklet half a page width left and the closed back shifts it half a page width right, while open spreads stay centered. The shift eases at 3.4/s, so it glides during the turn.
+- **Fallbacks**: `prefers-reduced-motion` skips the auto demo; pointer events use pointer capture so touch drags work too; rendering stops while idle and only redraws on state changes.
 
-## 文件职责
+## File roles
 
-| 文件 | 职责 |
+| File | Role |
 | --- | --- |
-| `index.html` | 画布、加载进度、提示与重播按钮 |
-| `src/pages.js` | 14 面 SVG 版式、压印滤镜、页脚、水印 |
-| `src/book.js` | 网格几何、卷曲与法线、双面材质、动画、纸垛 |
-| `src/main.js` | 相机灯光与阴影、桌面与接触阴影、指针交互、演示与 film 模式 |
-| `src/fonts-data.js` | 三套字体 latin 子集的 base64 内嵌 |
-| `src/styles.css` | 页面底色、加载态、提示条与移动端排版 |
-| `vendor/` | Three.js r175 模块与核心模块 |
-| `examples/media/` | 演示视频、GIF、关键帧与各跨页截图 |
+| `index.html` | Canvas, loader, hint and replay button |
+| `src/pages.js` | 14 SVG layouts, emboss filters, footers and watermarks |
+| `src/book.js` | Grid geometry, curl and normals, double-sided material, animation and page stacks |
+| `src/main.js` | Camera, lights and shadows, desk and contact shadow, pointer input, auto demo and film mode |
+| `src/fonts-data.js` | Base64-inlined latin subsets of the three typefaces |
+| `src/styles.css` | Page backdrop, loader, hint bar and mobile layout |
+| `vendor/` | Three.js r175 module and core module |
+| `examples/media/` | Demo video, GIF, key frames and spread screenshots |
 
-## 图片来源
+## Image sources
 
-页面里的标志、图案、版式和全部文案都是本仓库为虚构品牌 bloom 绘制的；翻页交互与演示视频由本仓库的 WebGL 渲染器生成，没有使用外部截图或素材。
+The monogram, patterns, layouts and all copy in this repository were created for the fictional brand bloom. The page-turn interaction and demo video come from this repository's own WebGL renderer, with no external screenshots or assets.

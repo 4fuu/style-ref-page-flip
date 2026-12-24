@@ -1,0 +1,204 @@
+@font-face {
+  font-family: 'MrDafoe';
+  src: url('../assets/fonts/MrDafoe-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cutive';
+  src: url('../assets/fonts/CutiveMono-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #e2ddd6;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: 'Cutive', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  color: #3a352d;
+}
+
+#scene {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  display: block;
+  outline: none;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* loader */
+#loader {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  background: #e2ddd6;
+  z-index: 30;
+  opacity: 1;
+  transition: opacity 0.6s ease, visibility 0.6s;
+}
+#loader.hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.loader-word {
+  font-family: 'MrDafoe', cursive;
+  font-size: clamp(54px, 9vw, 92px);
+  line-height: 1;
+  color: #3a352d;
+  opacity: 0.55;
+  transform: translateY(-2px);
+}
+.loader-track {
+  display: block;
+  width: 92px;
+  height: 1px;
+  background: rgba(58, 53, 45, 0.18);
+  overflow: hidden;
+}
+.loader-track i {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: rgba(58, 53, 45, 0.7);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  transition: transform 0.35s ease;
+}
+
+/* ui */
+#ui {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 20;
+  opacity: 0;
+  transition: opacity 0.9s ease;
+  font-size: 12px;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: rgba(54, 49, 41, 0.62);
+}
+body.ready #ui {
+  opacity: 1;
+}
+body.demo #ui,
+body:not(.ready) #ui {
+  opacity: 0;
+  pointer-events: none;
+}
+body.dark #ui {
+  color: rgba(238, 233, 224, 0.7);
+}
+#hint {
+  position: absolute;
+  left: 50%;
+  bottom: max(22px, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  white-space: nowrap;
+  text-align: center;
+  padding: 0 16px;
+}
+#hint .sep {
+  opacity: 0.55;
+  padding: 0 4px;
+}
+#replay {
+  position: absolute;
+  right: max(22px, env(safe-area-inset-right));
+  bottom: max(18px, env(safe-area-inset-bottom));
+  pointer-events: auto;
+  appearance: none;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid currentColor;
+  padding: 3px 1px;
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  cursor: pointer;
+  opacity: 0.85;
+  transition: opacity 0.25s ease;
+}
+#replay:hover,
+#replay:focus-visible {
+  opacity: 1;
+  outline: none;
+}
+#replay:focus-visible {
+  box-shadow: 0 0 0 2px rgba(58, 53, 45, 0.25);
+  border-radius: 2px;
+}
+body.dark #replay:focus-visible {
+  box-shadow: 0 0 0 2px rgba(238, 233, 224, 0.3);
+}
+
+@media (max-width: 720px) {
+  #hint {
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    bottom: max(54px, env(safe-area-inset-bottom));
+    white-space: normal;
+    width: min(92vw, 420px);
+  }
+  #replay {
+    right: 50%;
+    transform: translateX(50%);
+    bottom: max(16px, env(safe-area-inset-bottom));
+  }
+}
+
+/* page contact sheet (dev preview) */
+.sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  overflow: auto;
+  background: #e2ddd6;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 18px;
+  align-content: start;
+}
+.sheet figure {
+  margin: 0;
+}
+.sheet canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  box-shadow: 0 6px 22px rgba(40, 32, 20, 0.16);
+}
+.sheet figcaption {
+  margin-top: 6px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(54, 49, 41, 0.6);
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#E2DDD6" />
+    <title>bloom — Brand Guidelines</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./vendor/three.module.min.js"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <canvas id="scene" aria-label="bloom brand guidelines, an interactive page-turning booklet"></canvas>
+    <div id="loader" aria-live="polite">
+      <span class="loader-word">bloom</span>
+      <span class="loader-track"><i id="loader-fill"></i></span>
+    </div>
+    <div id="ui">
+      <div id="hint">drag a page corner to turn <span class="sep">·</span> click, scroll or use the arrow keys</div>
+      <button id="replay" type="button">replay demo</button>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
